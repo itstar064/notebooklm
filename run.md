@@ -1,0 +1,1 @@
+./.venv/Scripts/python.exe app.py --pdf pdf/test.pdf --prompt prompts/prompts.txt --notebook-url https://notebooklm.google.com/notebook/29586c92-2c40-473b-bd00-dc650aae965e

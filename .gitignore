@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Persistent Google/Chrome browser profile - contains session cookies/auth
+# tokens, must never be committed.
+/browser/
+
+# Runtime artifacts
+/output/
+/logs/*.log
+
+# Local configuration (Phase 2) - keep only the checked-in example
+/config/config.json
+
+# User's own study material PDFs - often large/private/copyrighted; the
+# folder structure is kept, the files are not.
+/pdf/*.pdf
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
